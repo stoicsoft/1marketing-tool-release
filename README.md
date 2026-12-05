@@ -83,6 +83,30 @@ Recent releases: **1.8.0** added Campaigns (Beta), which plans a season of video
 
 It has no daily rank tracker and no backlink index of its own: positions come from Search Console and on-demand SERP checks, and backlinks come from your DataForSEO key.
 
+## Screenshots
+
+<p align="center"><img src="images/screenshots/01-campaign-results.jpg" alt="Campaign results for a launch week campaign: a LinkedIn post, an X thread, a Reddit post, a blog article, an Instagram post and a Facebook post, each with schedule and post controls" width="100%"></p>
+<p align="center"><sub><b>Campaign results.</b> One brief becomes a piece for each channel, and each piece can be regenerated, sent to another channel, scheduled or posted.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/02-content-calendar.jpg" alt="Content Calendar in month view for November 2026 with scheduled posts on several days and channel and status filters on the left" width="380"><br><sub><b>Content Calendar.</b> Scheduled and published posts by month, week or day, filtered by channel and status.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/03-signalify-inbox.jpg" alt="Signalify inbox listing scored posts from Reddit, X, Quora, LinkedIn and Hacker News, with one Reddit post open and a drafted reply below it" width="380"><br><sub><b>Signalify.</b> Posts that match your keywords, scored for intent, with a drafted reply you copy and post yourself.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/04-site-audit.jpg" alt="Site Audit overview for example-shop.com: health score 81, URLs crawled, errors, warnings and notices, top issues, HTTP status, status by depth and crawl coverage" width="380"><br><sub><b>Site Audit.</b> The overview after a crawl: health score, top issues, status codes, depth and coverage.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/05-site-audit-crawl-changes.jpg" alt="Site Audit, Issues tab: every issue with a trend line and the change, added, new and removed counts since the previous crawl, and a notification that site health dropped" width="380"><br><sub><b>Crawl changes.</b> Each issue shows what changed since the last crawl, and a notification tells you when site health drops.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/06-search-performance.jpg" alt="Performance, Search performance tab: clicks, impressions, CTR and average position from Google Search Console with a chart and a queries table" width="380"><br><sub><b>Performance.</b> Search Console clicks, impressions, CTR and position, with the queries behind them.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/07-ai-visibility.jpg" alt="AI Visibility tracker for hiking daypacks on the Trends and terms tab: visibility, position, sentiment and share of voice, a trend chart and a search terms table" width="380"><br><sub><b>AI Visibility.</b> How often AI answers mention and cite your brand, over time and per search term.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/08-campaign-episode.jpg" alt="An episode page in Campaigns: the stages Spec, Script, Look, Proof, Film, Versions, Copy, Publish and Results with their status, thumbnails and captured product screens" width="380"><br><sub><b>Campaigns (Beta): an episode.</b> Every stage from script to results with its status and files, while 1VideoTool renders a version.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/09-campaign-look-cast-voices.jpg" alt="The Look, cast and voices screen in Campaigns: two characters drawn in 1DesignTool, the agents picked for design and directing, and an approval made by an agent over MCP" width="380"><br><sub><b>Campaigns (Beta): look, cast and voices.</b> The characters, the agents that draw and direct them, and the approval that locks them in.</sub></td>
+  </tr>
+</table>
+
 ## Updates
 
 1MarketingTool updates itself with electron-updater. Each release carries `latest-mac.yml`, `latest-windows.yml` and `latest-linux.yml`; the app reads the one for your platform, downloads the new build (the ZIP on macOS, the setup `.exe` on Windows, the AppImage on Linux) and checks its SHA-512 before installing. The `.deb` is not in the update feed, so install new versions of it by hand. Only published releases are served; drafts are not.
