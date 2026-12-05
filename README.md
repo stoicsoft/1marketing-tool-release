@@ -1,279 +1,112 @@
-# 1MarketingTool
+<p align="center">
+  <a href="https://1marketingtool.com"><img src="images/banner.png" alt="1MarketingTool: Research, write and publish without renting an SEO suite." width="100%"></a>
+</p>
 
-### Local-first marketing automation for founders who ship their own product
+<h1 align="center">1MarketingTool</h1>
 
-[![Download for macOS](https://img.shields.io/badge/Download-macOS-000000?style=for-the-badge&logo=apple)](https://github.com/stoicsoft/1marketingtool-releases/releases/latest)
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows)](https://github.com/stoicsoft/1marketingtool-releases/releases/latest)
-[![Website](https://img.shields.io/badge/Website-1marketingtool.com-2563EB?style=for-the-badge)](https://1marketingtool.com)
-
----
-
-**1MarketingTool** is a desktop marketing engine for indie hackers, solo founders, and small product teams. It brings content generation, SEO research, rank monitoring, AI visibility tracking, design assets, scheduling, and directory submission into one local app.
-
-> **Zero cloud account required.** Your workspace, content library, API keys, and marketing data stay on your machine.
-
-![1MarketingTool marketing stack](https://1marketingtool.com/og-image.png)
-
----
-
-## Why 1MarketingTool?
-
-| Fragmented Marketing Stack | With 1MarketingTool |
-|----------------------------|---------------------|
-| Write launches, changelogs, and social posts by hand | Generate channel-tailored campaigns from one source |
-| Copy content between AI tools, docs, and schedulers | Keep every draft, asset, and publish attempt in a local library |
-| Pay for separate SEO, rank, and content tools | Research keywords, build briefs, track rankings, and audit pages in one app |
-| Guess whether AI answers mention your brand | Track AI visibility, citations, competitors, and sentiment |
-| Manually submit to product directories | Match directories, prepare submissions, and track outcomes |
-| Store strategy and credentials in cloud SaaS | Use BYOK credentials stored in the OS keychain |
-
----
-
-## Key Features
-
-### Content Machine
-
-Drop in a feature, keyword, URL, release note, or product update. 1MarketingTool generates campaign-ready content in your brand voice, across the channels you actually use.
-
-![Content Library](https://1marketingtool.com/screenshots/content_library.jpg)
-
-**Content features:**
-- Generate blog posts, changelogs, social posts, threads, Reddit drafts, and video scripts
-- Create multi-language campaign sets from one source
-- Store every generated item in a local content library
-- Edit, approve, archive, schedule, or publish from one review flow
-- Use product profile, brand voice, screenshots, supporting files, and optional source-code context
-
----
-
-### Design Studio
-
-Generate on-brand visuals for launches, feature posts, OG cards, banners, stories, and social campaigns. Outputs render locally into your asset library.
-
-![Design Studio](https://1marketingtool.com/screenshots/design_studio.jpg)
-
-**Design features:**
-- Create feature images, social cards, banners, and launch visuals
-- Use bundled design systems, local fonts, and product context
-- Save generated assets into reusable collections
-- Bring your own image-generation provider key
-
----
-
-### Content Calendar & Distribution
-
-Plan content across channels, customize each target, and publish from the desktop app. Tokens are stored in your OS keychain.
-
-![Content Calendar](https://1marketingtool.com/screenshots/content_calendar.jpg)
-
-**Distribution features:**
-- Schedule posts across connected channels
-- Publish immediately or let local auto-publish run while the app is open
-- Review per-channel overrides before anything goes live
-- Audit manual posts and scheduled publish attempts in distribution history
-- Connect channels such as WordPress, Ghost, X, LinkedIn, Bluesky, Mastodon, Discord, Slack, Telegram, and custom APIs
-
----
-
-### Performance, Search & SEO Health
-
-Bring together Google Search Console, GA4, PageSpeed, backlinks, rank tracking, and SEO health for each product you run.
-
-![Performance Analytics](https://1marketingtool.com/screenshots/performance_analytics.jpg)
-
-**Performance features:**
-- Unified dashboard for traffic, search, rank, SEO health, links, and page speed
-- Google Search Console and GA4 setup flows
-- Technical SEO crawler for indexability, metadata, headings, and content health
-- Google request indexing workflow and IndexNow submissions
-- Activity logs for syncs, API calls, AI runs, and automation
-
-![IndexNow](https://1marketingtool.com/screenshots/indexnow.jpg)
-
----
-
-### Keyword Explorer & SERP-Grounded Briefs
-
-Research keywords, cluster topics, analyze ranking pages, and turn search intent into briefs that are grounded in the current SERP.
-
-![Keyword Cluster](https://1marketingtool.com/screenshots/keyword_cluster.jpg)
-
-**SEO research features:**
-- Keyword planner with volume, difficulty, CPC, intent, and ranked keywords
-- Semantic keyword clustering with your local AI CLI
-- Saved keywords and topic groups per project
-- Content briefs with title, meta, outline, questions, and competitor URLs
-- SERP analysis with ranking pages and authority signals
-
-![Content Brief Preview](https://1marketingtool.com/screenshots/content_brief_preview.jpg)
-
-![SERP Analysis](https://1marketingtool.com/screenshots/serp_analysis.jpg)
-
----
-
-### AI Visibility / AEO / GEO
-
-Track how often your brand appears, ranks, and is cited inside AI-generated answers, then compare your share of voice against competitors.
-
-![AI Visibility Dashboard](https://1marketingtool.com/screenshots/ai_visibility_dashboard.jpg)
-
-**AI visibility features:**
-- Track brand presence, citation count, rank, and sentiment across AI answer surfaces
-- Monitor prompts that matter to your product category
-- Compare your brand against competitors
-- Save trackers and rerun them over time
-- Use Prompt Explorer to run one prompt across installed AI CLI agents side by side
-
-![AI Visibility Keywords](https://1marketingtool.com/screenshots/ai_visibility_keywords_table.jpg)
-
----
-
-### Directory Submit
-
-Turn a product profile into directory submissions without keeping a manual spreadsheet.
-
-![Directory Submit](https://1marketingtool.com/screenshots/directory_submit.jpg)
-
-**Directory features:**
-- Curated directory database for launch, startup, SaaS, and dev-tool listings
-- AI-assisted matching against your product profile
-- Submission status tracking per directory
-- Human review gates before submissions go out
-- Fallback export for directories that require manual completion
-
----
-
-## Local-First Architecture
-
-1MarketingTool is built as a native desktop app with Electron, React, TypeScript, SQLite, and OS keychain storage.
-
-**Privacy model:**
-- App data is stored locally in SQLite
-- API keys and OAuth tokens are stored in macOS Keychain or Windows Credential Manager
-- There is no required 1MarketingTool cloud account
-- Outbound requests go to the APIs you explicitly configure
-- Backups and exports stay under your control
-
-**AI model:**
-- Bring your own OpenAI, Claude, Gemini, or other provider keys
-- Use local AI CLI agents such as Claude Code, Codex, Gemini CLI, OpenCode, Amp, Qwen, or Aider where supported
-- Use bundled MCP servers for rank, browser, and content workflows
-
----
-
-## Supported Platforms
-
-| Platform | Architecture | Release Asset |
-|----------|--------------|---------------|
-| macOS | Apple Silicon (arm64) | `.dmg`, `.zip` |
-| macOS | Intel (x64) | `.dmg`, `.zip` |
-| Windows | x64 | `.exe` installer |
-| Linux | Roadmap | Not packaged yet |
-
----
-
-## System Requirements
-
-- **macOS**: Apple Silicon or Intel Mac
-- **Windows**: Windows 10 or Windows 11, x64
-- **Network**: Required only for configured APIs and publishing targets
-- **API keys**: Optional, depending on which providers and workflows you enable
-
-Packaged desktop builds do not require Node.js or a local development environment.
-
----
-
-## Getting Started
-
-1. **Download** the latest build for macOS or Windows from [GitHub Releases](https://github.com/stoicsoft/1marketingtool-releases/releases/latest).
-2. **Create a workspace** and add your product name, URL, tagline, audience, and brand voice.
-3. **Choose an AI engine** with BYOK provider credentials or a supported local AI CLI.
-4. **Connect data sources** such as Google Search Console, GA4, DataForSEO, PageSpeed, or Ahrefs where needed.
-5. **Generate your first campaign** from a keyword, feature update, URL, or release note.
-6. **Review and schedule** the generated content, visuals, and channel-specific posts.
-
----
-
-## Release Assets
-
-Electron Builder currently produces these artifact names from the desktop app source:
-
-| Asset | Purpose |
-|-------|---------|
-| `1MarketingTool-<version>-mac-arm64.dmg` | macOS Apple Silicon installer |
-| `1MarketingTool-<version>-mac-x64.dmg` | macOS Intel installer |
-| `1MarketingTool-<version>-mac-arm64.zip` | macOS Apple Silicon auto-update artifact |
-| `1MarketingTool-<version>-mac-x64.zip` | macOS Intel auto-update artifact |
-| `1MarketingTool-<version>-windows-setup.exe` | Windows x64 installer |
-
-When auto-updates are enabled in the desktop source, attach the generated update metadata files to the same GitHub Release.
-
----
-
-## What's New
-
-See [CHANGELOG.md](https://github.com/stoicsoft/1marketingtool-releases/blob/main/CHANGELOG.md) for release notes.
-
----
-
-## FAQ
-
-<details>
-<summary><strong>Is my data stored in the cloud?</strong></summary>
-
-No. 1MarketingTool stores its workspace data locally on your machine. Credentials are stored in the OS keychain. The app only talks to APIs you configure.
-</details>
-
-<details>
-<summary><strong>What does BYOK mean?</strong></summary>
-
-BYOK means Bring Your Own Key. You provide provider credentials for services such as OpenAI, Claude, Gemini, DataForSEO, Google Search Console, GA4, PageSpeed, Ahrefs, and publishing channels. You pay those providers directly, with no API markup from 1MarketingTool.
-</details>
-
-<details>
-<summary><strong>Do I need to connect a GitHub repo?</strong></summary>
-
-No. Source-code context is optional. It makes feature-driven content more specific, but you can generate campaigns from product profiles, keywords, URLs, release notes, and manual descriptions.
-</details>
-
-<details>
-<summary><strong>Can 1MarketingTool publish automatically?</strong></summary>
-
-Yes, for configured channels with working credentials. Scheduled posts publish on local sweeps while the app is open and the machine is awake. You can also publish manually after review.
-</details>
-
-<details>
-<summary><strong>Does it replace Ahrefs, Semrush, Surfer, Buffer, and AI writing tools?</strong></summary>
-
-It is designed to consolidate the solo-founder workflow those tools often cover: content generation, keyword research, SERP briefs, rank visibility, scheduling, and publishing. Some workflows still depend on external data providers you configure with your own keys.
-</details>
-
-<details>
-<summary><strong>Is Linux supported?</strong></summary>
-
-Linux is on the roadmap. The current release target is macOS and Windows.
-</details>
-
----
-
-## Links
-
-- **Website**: [1marketingtool.com](https://1marketingtool.com)
-- **Documentation**: [1marketingtool.com/docs](https://1marketingtool.com/docs)
-- **Releases**: [GitHub Releases](https://github.com/stoicsoft/1marketingtool-releases/releases)
-- **Changelog**: [CHANGELOG.md](https://github.com/stoicsoft/1marketingtool-releases/blob/main/CHANGELOG.md)
-- **Support**: [GitHub Issues](https://github.com/stoicsoft/1marketingtool-releases/issues)
-- **Contact**: [hello@stoicsoft.com](mailto:hello@stoicsoft.com)
-
----
-
-## Keywords
-
-marketing automation, local-first marketing app, desktop marketing software, AI content generation, indie hacker marketing, solo founder marketing, content machine, content calendar, social scheduling, AI design studio, keyword research, keyword clustering, SEO content briefs, SERP analysis, rank tracking, AI visibility tracking, answer engine optimization, generative engine optimization, AEO, GEO, Google Search Console, GA4, PageSpeed, DataForSEO, IndexNow, directory submission, product launch directories, BYOK, local AI CLI, Electron app, macOS marketing app, Windows marketing app, StoicSoft
-
----
+<p align="center"><strong>One desktop app to research, write, publish and measure your marketing, on your own machine.</strong></p>
 
 <p align="center">
-  <strong>Your entire marketing engine. Running on your machine.</strong><br>
-  <a href="https://1marketingtool.com">1marketingtool.com</a>
+  <a href="https://github.com/stoicsoft/1marketing-tool-release/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/1marketing-tool-release?label=latest&color=8A5A2B"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-8A5A2B">
 </p>
+
+<p align="center">
+  <a href="https://github.com/stoicsoft/1marketing-tool-release/releases/latest"><strong>Download</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://1marketingtool.com">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://1marketingtool.com/changelog">Changelog</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/stoicsoft/1marketing-tool-release/issues">Report an issue</a>
+</p>
+
+---
+
+1MarketingTool is a local-first marketing app for founders and small teams who market their own product. It writes channel-ready campaigns, schedules and publishes them, audits your site, tracks your brand in AI answers, and finds people asking for what you sell, all in one window. Instead of paying for a writing tool, a scheduler, an SEO suite and an AI-visibility tracker, you run one app with your own keys and AI.
+
+- **Your data stays on your disk.** Projects, content and logs live in a local database with no account and no StoicSoft server in between. API keys and channel tokens go to the OS keychain.
+- **Your own AI, with no markup.** Use your own OpenAI, Anthropic or Gemini key, an AI CLI you already have such as Claude Code or Codex, or a model on your machine through 1LocalAITool, LM Studio or Ollama.
+- **Free to start, Pro once.** Free covers one workspace and two projects with every feature; Pro is a one-time license from $29.
+
+## Download
+
+<!-- release:download -->
+**Latest: [v1.9.2](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.2)**, released December 5, 2026.
+
+| Platform | Download | Size |
+|---|---|---|
+| macOS, Apple silicon | [`1MarketingTool-1-9-2-mac-arm64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-mac-arm64.dmg) | 185 MB |
+| macOS, Intel | [`1MarketingTool-1-9-2-mac-x64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-mac-x64.dmg) | 200 MB |
+| Windows installer | [`1MarketingTool-1-9-2-windows-setup.exe`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-windows-setup.exe) | 165 MB |
+| Linux, AppImage | [`1MarketingTool-1-9-2-linux.AppImage`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-linux.AppImage) | 189 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MarketingTool-1-9-2-linux-amd64.deb`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-linux-amd64.deb) | 150 MB |
+<!-- /release:download -->
+
+On a Mac, pick the DMG for your chip and move the app into Applications. On Linux, install the `.deb` on Debian or Ubuntu, or make the AppImage executable and run it. The Windows installer is not code-signed yet, so SmartScreen may warn on first run: choose **More info**, then **Run anyway**.
+
+Older versions are on the [Releases](https://github.com/stoicsoft/1marketing-tool-release/releases) page.
+
+<!-- release:notes -->
+## What's new in 1.9.2
+
+- **One StoicSoft MCP name, `stoicsoft_1mkt`.** The StoicSoft MCP gateway now ships inside the app, and every agent entry it writes uses that name. The tools and what they do are unchanged.
+- **Your existing setup moves over by itself.** Old `onemarketingtool` entries in Claude Code, Codex, Gemini CLI, Cursor and the other supported agents move to the new name on first start, with every file backed up in `~/.stoicsoft/backups`.
+- **More agents.** AI Access adds GitHub Copilot CLI, Qwen Code, Amp and Command Code from the signed StoicSoft agent catalog, so new agents appear without an app update.
+- **Mistral Vibe and DeepSeek Harness in chat.** Both work as chat agents when installed; DeepSeek Harness also writes content and runs read-only.
+- **Clearer messages across StoicSoft apps.** Before it calls another StoicSoft app, 1MarketingTool checks what that app supports and says which one to update if a feature needs a newer version.
+- **Fixes.** The Intel Mac app no longer bundles Apple silicon components, and Windows no longer offers an older version as an update.
+
+Recent releases: **1.8.0** added Campaigns (Beta), which plans a season of video episodes and produces them with the other StoicSoft apps, with your approval at five points. **1.6.0** rebuilt Site Audit into a full technical SEO auditor and moved the app to a supported Electron runtime.
+
+[Full release notes](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.2)
+<!-- /release:notes -->
+
+## Features
+
+| Feature | What it does |
+|---|---|
+| Content Machine | Turns a brief, a URL or product facts into pieces shaped for each channel (LinkedIn post, X thread, Reddit post, blog article and more) in your brand voice and languages. Regenerate any piece and keep versions. |
+| Repurpose and Pipelines | Turns one finished post into native versions for other channels. Pipelines watch a social account, a public URL or a folder on your machine and turn each new item into drafts or scheduled posts. |
+| Design Studio and video | Makes feature images, banners and social cards, generates images on your CLI or API key, captures a website's visual style, and renders short videos locally. |
+| Content Calendar | Schedules and auto-publishes to 17 networks, including X, LinkedIn, Instagram, Threads, Bluesky, YouTube, WordPress and Ghost, plus a Custom API. Follow-up comments run through a queue. |
+| Distribution Performance | Reads each post's results back from the platform's own analytics. Distribution History logs what went where and when. |
+| Signalify | Listens for your keywords on Reddit, X, LinkedIn, Hacker News, Stack Overflow, Quora and forums, scores each match 0 to 100 for intent, and drafts a reply you post yourself. |
+| Site Audit | Crawls up to 10,000 pages, runs 156 checks, shows what changed since the last crawl, schedules crawls and writes fix briefs for your coding agent. |
+| Performance | Puts Google Search Console and GA4 in one dashboard, compared with the previous period, with Bing Webmaster for backlinks and index checks. |
+| Keyword research and briefs | Keyword volume, difficulty and intent through your DataForSEO key, keyword clustering, SERP analysis and content briefs. |
+| AI Visibility | Tracks whether Google AI Overview, Google AI Mode, ChatGPT, Perplexity, Gemini, Claude and Grok mention and cite your brand, with share of voice against competitors. Mentions finds the questions that already cite you. |
+| Indexing and directories | Google Request Index and IndexNow get new pages crawled; Directory Submit works through 367 startup and product directories. |
+| Campaigns (Beta) | Plans a season of video episodes and runs each one through 1DesignTool, 1AudioTool, 1VideoTool and Stoic Browser, with your approval at five points. |
+| AI Access (MCP) | Connects Claude Code, Codex, Gemini CLI, Cursor and other agents to `stoicsoft_1mkt`. Per-group and per-tool switches decide what an agent may read, write or publish, and publishing can be limited to content a person approved. |
+| Encrypted sync (Pro) | Moves a workspace between your own devices over the same Wi-Fi, through a synced folder such as iCloud Drive or Dropbox, or through your own S3-compatible bucket. |
+
+It has no daily rank tracker and no backlink index of its own: positions come from Search Console and on-demand SERP checks, and backlinks come from your DataForSEO key.
+
+## Updates
+
+1MarketingTool updates itself with electron-updater. Each release carries `latest-mac.yml`, `latest-windows.yml` and `latest-linux.yml`; the app reads the one for your platform, downloads the new build (the ZIP on macOS, the setup `.exe` on Windows, the AppImage on Linux) and checks its SHA-512 before installing. The `.deb` is not in the update feed, so install new versions of it by hand. Only published releases are served; drafts are not.
+
+## System requirements
+
+- **macOS:** 13 Ventura or later, on Apple silicon or Intel.
+- **Windows:** 64-bit (x64).
+- **Linux:** x64, as a `.deb` for Debian or Ubuntu or as an AppImage. Keys are stored in the Linux secret service.
+- **Internet:** for the APIs and channels you configure, license activation and update checks.
+
+## Pricing
+
+- **Free:** $0, with one workspace, two projects, Search Console project import, and every content, SEO, channel and AI feature inside those limits.
+- **Pro:** a one-time license per device, not a subscription: $29 for one device, $59 for three or $89 for five. It removes the workspace and project limits and adds local data import, backup restore, export and encrypted sync between your devices.
+- A StoicSoft bundle key also activates Pro.
+
+Details on [1marketingtool.com/pricing](https://1marketingtool.com/pricing).
+
+## Support
+
+- **Bugs and requests:** [GitHub Issues](https://github.com/stoicsoft/1marketing-tool-release/issues)
+- **Email:** [hello@stoicsoft.com](mailto:hello@stoicsoft.com)
+
+---
+
+<p align="center">Made by <a href="https://stoicsoft.com">StoicSoft</a> · This repository hosts installers and the update feed; the source code lives elsewhere.</p>
