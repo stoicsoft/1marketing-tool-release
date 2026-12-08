@@ -32,15 +32,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.9.2](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.2)**, released December 5, 2026.
+**Latest: [v1.9.6](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.6)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MarketingTool-1-9-2-mac-arm64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-mac-arm64.dmg) | 185 MB |
-| macOS, Intel | [`1MarketingTool-1-9-2-mac-x64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-mac-x64.dmg) | 200 MB |
-| Windows installer | [`1MarketingTool-1-9-2-windows-setup.exe`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-windows-setup.exe) | 165 MB |
-| Linux, AppImage | [`1MarketingTool-1-9-2-linux.AppImage`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-linux.AppImage) | 189 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MarketingTool-1-9-2-linux-amd64.deb`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.2/1MarketingTool-1-9-2-linux-amd64.deb) | 150 MB |
+| macOS, Apple silicon | [`1MarketingTool-1-9-6-mac-arm64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-mac-arm64.dmg) | 185 MB |
+| macOS, Intel | [`1MarketingTool-1-9-6-mac-x64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-mac-x64.dmg) | 200 MB |
+| Windows installer | [`1MarketingTool-1-9-6-windows-setup.exe`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-windows-setup.exe) | 165 MB |
+| Linux, AppImage | [`1MarketingTool-1-9-6-linux.AppImage`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-linux.AppImage) | 189 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MarketingTool-1-9-6-linux-amd64.deb`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-linux-amd64.deb) | 150 MB |
 <!-- /release:download -->
 
 On a Mac, pick the DMG for your chip and move the app into Applications. On Linux, install the `.deb` on Debian or Ubuntu, or make the AppImage executable and run it. The Windows installer is not code-signed yet, so SmartScreen may warn on first run: choose **More info**, then **Run anyway**.
@@ -48,18 +48,13 @@ On a Mac, pick the DMG for your chip and move the app into Applications. On Linu
 Older versions are on the [Releases](https://github.com/stoicsoft/1marketing-tool-release/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.9.2
+## What's new in 1.9.6
 
-- **One StoicSoft MCP name, `stoicsoft_1mkt`.** The StoicSoft MCP gateway now ships inside the app, and every agent entry it writes uses that name. The tools and what they do are unchanged.
-- **Your existing setup moves over by itself.** Old `onemarketingtool` entries in Claude Code, Codex, Gemini CLI, Cursor and the other supported agents move to the new name on first start, with every file backed up in `~/.stoicsoft/backups`.
-- **More agents.** AI Access adds GitHub Copilot CLI, Qwen Code, Amp and Command Code from the signed StoicSoft agent catalog, so new agents appear without an app update.
-- **Mistral Vibe and DeepSeek Harness in chat.** Both work as chat agents when installed; DeepSeek Harness also writes content and runs read-only.
-- **Clearer messages across StoicSoft apps.** Before it calls another StoicSoft app, 1MarketingTool checks what that app supports and says which one to update if a feature needs a newer version.
-- **Fixes.** The Intel Mac app no longer bundles Apple silicon components, and Windows no longer offers an older version as an update.
+- **1MarketingTool supports OpenCode 2.** When the chat connection to OpenCode is not used, a campaign's writer starts OpenCode on its own.
+- **OpenCode installed only as `opencode2` is found.** OpenCode 2's npm beta installs a program named `opencode2` and no `opencode`.
+- **OpenCode 1 chats and writing runs now always work in their own folder.** Before, OpenCode 1 could work in a different folder from the one 1MarketingTool gave the run.
 
-Recent releases: **1.8.0** added Campaigns (Beta), which plans a season of video episodes and produces them with the other StoicSoft apps, with your approval at five points. **1.6.0** rebuilt Site Audit into a full technical SEO auditor and moved the app to a supported Electron runtime.
-
-[Full release notes](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.2)
+[Full release notes](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.6)
 <!-- /release:notes -->
 
 ## Features
