@@ -32,15 +32,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.9.6](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.6)**, released December 8, 2026.
+**Latest: [v1.9.7](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.7)**, released December 16, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MarketingTool-1-9-6-mac-arm64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-mac-arm64.dmg) | 185 MB |
-| macOS, Intel | [`1MarketingTool-1-9-6-mac-x64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-mac-x64.dmg) | 200 MB |
-| Windows installer | [`1MarketingTool-1-9-6-windows-setup.exe`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-windows-setup.exe) | 165 MB |
-| Linux, AppImage | [`1MarketingTool-1-9-6-linux.AppImage`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-linux.AppImage) | 189 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MarketingTool-1-9-6-linux-amd64.deb`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.6/1MarketingTool-1-9-6-linux-amd64.deb) | 150 MB |
+| macOS, Apple silicon | [`1MarketingTool-1-9-7-mac-arm64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.7/1MarketingTool-1-9-7-mac-arm64.dmg) | 186 MB |
+| macOS, Intel | [`1MarketingTool-1-9-7-mac-x64.dmg`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.7/1MarketingTool-1-9-7-mac-x64.dmg) | 200 MB |
+| Windows installer | [`1MarketingTool-1-9-7-windows-setup.exe`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.7/1MarketingTool-1-9-7-windows-setup.exe) | 165 MB |
+| Linux, AppImage | [`1MarketingTool-1-9-7-linux.AppImage`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.7/1MarketingTool-1-9-7-linux.AppImage) | 190 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MarketingTool-1-9-7-linux-amd64.deb`](https://github.com/stoicsoft/1marketing-tool-release/releases/download/v1.9.7/1MarketingTool-1-9-7-linux-amd64.deb) | 150 MB |
 <!-- /release:download -->
 
 On a Mac, pick the DMG for your chip and move the app into Applications. On Linux, install the `.deb` on Debian or Ubuntu, or make the AppImage executable and run it. The Windows installer is not code-signed yet, so SmartScreen may warn on first run: choose **More info**, then **Run anyway**.
@@ -48,13 +48,16 @@ On a Mac, pick the DMG for your chip and move the app into Applications. On Linu
 Older versions are on the [Releases](https://github.com/stoicsoft/1marketing-tool-release/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.9.6
+## What's new in 1.9.7
 
-- **1MarketingTool supports OpenCode 2.** When the chat connection to OpenCode is not used, a campaign's writer starts OpenCode on its own.
-- **OpenCode installed only as `opencode2` is found.** OpenCode 2's npm beta installs a program named `opencode2` and no `opencode`.
-- **OpenCode 1 chats and writing runs now always work in their own folder.** Before, OpenCode 1 could work in a different folder from the one 1MarketingTool gave the run.
+- **Site Audit now scores how ready your site is for AI agents.** A new Agent readiness card on the Overview tab gives a score out of 100 from ten checks.
+- **A crawl your site's firewall stops is now reported as blocked, not as a broken site.** When Cloudflare, Vercel, AWS WAF / CloudFront, Akamai, Sucuri, DataDome, HUMAN or Imperva answers with a challenge or a block, the Overview tab names…
+- **Bring your dashboard data to your own AI.** A new download button in the Dashboard's Sites toolbar opens Bring this data to your AI, with three choices.
+- **Two new MCP tools give a connected agent the same data.** `dashboard_get_overview` returns every site of a workspace with its numbers and what needs attention, and `dashboard_get_site` returns one site in…
+- **The Dashboard's Needs attention list now flags sharp traffic drops.** A site whose clicks fell by 30% or more, or whose impressions fell by 40% or more, against the previous period is listed first with the numbers…
+- **Site Audit crawls finish sooner.** The crawler reuses its connections and checks files while pages are still loading, without sending requests to a site any faster than before.
 
-[Full release notes](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.6)
+[Full release notes](https://github.com/stoicsoft/1marketing-tool-release/releases/tag/v1.9.7)
 <!-- /release:notes -->
 
 ## Features
